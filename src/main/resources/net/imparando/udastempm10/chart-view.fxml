@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="net.imparando.udastempm10.ChartController">
+
+    <center>
+        <LineChart fx:id="lineChart">
+            <xAxis>
+                <NumberAxis label="Tempo" />
+            </xAxis>
+            <yAxis>
+                <NumberAxis label="Valore" />
+            </yAxis>
+        </LineChart>
+    </center>
+
+</BorderPane>
