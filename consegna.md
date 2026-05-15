@@ -29,5 +29,5 @@ mentre l'altro contiene i dati dei PM10 raccolti dai tre sensori presenti a Bres
 - Il codice deve essere ben organizzato e commentato, con una chiara separazione tra la logica di lettura dei dati, la logica di visualizzazione e il controller JavaFX.
 - Il progetto deve essere compilabile ed eseguibile senza errori, e deve mostrare correttamente il grafico con i dati dei PM10.
 - Dovrà anche essere preparata una presentazione (una breve demo con, opzionalmente, delle slide) che illustri il funzionamento dell'applicazione e le scelte progettuali fatte.
-- La scadenza per la consegna è il 15 maggio 2026.
-- Il progetto sarà valutato in base alla correttezza, alla qualità del codice, alla chiarezza della documentazione e alla capacità di visualizzare correttamente i dati nel grafico. Verrà inoltre apprezzata l'originalità nell'approccio alla visualizzazione dei dati e nella gestione della quantità di informazioni da mostrare.
+- La scadenza per la consegna è il 29 maggio 2026.
+- Il progetto sarà valutato in base alla bontà delle scelte sul tema affrontato, alla correttezza e all'interfaccia grafica del programma consegnato, e alla capacità di esporre il lavoro svolto. Verrà inoltre apprezzata l'originalità nell'approccio alla visualizzazione dei dati e nella gestione della quantità di informazioni da mostrare.
